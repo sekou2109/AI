@@ -1,12 +1,21 @@
 '''
+ING 3, IA, Semaine B
+
 (Voir la sortie du programme)
+
 Conclusion :
 Nous avons testé différentes combinaisons entre les méthodes de représentation du
 texte (Bag of Words et TF-IDF) et les modèles de classification (Naive Bayes et Régression Logistique).
 Dans l’ensemble, les résultats obtenus sont supérieurs à 80% sur les différentes métriques,
 y compris l’accuracy. Cependant, le meilleur modèle est la Régression Logistique
 associée à TF-IDF, qui obtient les performances les plus élevées et les plus équilibrées (+83%).
+Nous avons travaillé sur les Amazon reviews
 
+Réalisé par :
+- Hadj Rabearimanana
+- Nezar El Medkour
+- Sékou Bah
+- Zaynab Merimi
 '''
 
 import kagglehub
